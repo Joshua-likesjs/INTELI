@@ -1,7 +1,9 @@
 # INTELI — Simulados do Processo Seletivo
 
-**Eixo Prova** (matemática — série S1–S8 abaixo) e **Eixo Projeto**
-(dinâmica de grupo — pasta [`eixo-projeto/`](eixo-projeto/)).
+**Eixo Prova** (matemática — série S1–S8 abaixo), **Eixo Projeto**
+(dinâmica de grupo — pasta [`eixo-projeto/`](eixo-projeto/)) e
+**Resultados** (notas oficiais + simuladas — pasta
+[`resultados/`](resultados/RESULTADOS-SIMULADOS.md)).
 
 A série de matemática foi montada no formato oficial do edital 2027. Todas as
 questões são **recortes integrais dos cadernos oficiais** da Inteli (2022.1 a
@@ -92,3 +94,10 @@ Redações finais submetidas no processo seletivo (faixa 450–600 palavras):
 |---------|------|----------|
 | [`redacao-1-armaggedon.md`](redacao-1-armaggedon.md) | Equipe Armaggedon — campeã de inovação em robótica | 599 |
 | [`redacao-2-talon.md`](redacao-2-talon.md) | TALON — rastreamento animal com ESP32 | 579 |
+
+
+## Resultados
+
+| Arquivo | Conteúdo |
+|---------|----------|
+| [`resultados/RESULTADOS-SIMULADOS.md`](resultados/RESULTADOS-SIMULADOS.md) | Painel de notas: Eixo Prova oficial (13/20, zero penalizações, aprovado no eixo) + notas simuladas de Perfil, Projeto e Entrevista · resultado final do processo: **03/12** |
