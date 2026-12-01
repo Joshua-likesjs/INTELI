@@ -2,27 +2,33 @@
 
 **Candidato:** Josué Gabriel Freitas da Silva (Manaus-AM) · **Curso alvo:** Engenharia de Software
 
-Painel consolidado de desempenho nos três eixos do PS 2027, com notas simuladas
-(estimativas de banca) e o resultado oficial do Eixo Prova. Atualizado em 01/12/2026.
+Painel de notas: resultado oficial do Eixo Prova (folha corrigida da Adalove) +
+notas simuladas (estimativas de banca) dos demais eixos. Atualizado em 01/12/2026.
+
+> **Status do processo:** aguardando resultado final — **03/12** (1ª chamada),
+> 11/12 (2ª) e 22/12 (3ª) · bolsa: **10/12**. Nada aqui é resultado final ainda.
 
 ---
 
-## 1. Eixo Prova — 18/10/2026 (RESULTADO OFICIAL: APROVADO)
+## 1. Eixo Prova — 18/10/2026 (resultado oficial do eixo: aprovado no corte de 19/10)
 
-Aprovado no corte do Eixo Prova (divulgado 19/10 na Adalove) — Eixo Perfil liberado.
+**Folha de prova corrigida (Adalove, 30/11/2026):**
 
-**Post-mortem conferido contra o gabarito:**
+| Indicador | Valor oficial |
+|-----------|---------------|
+| Total de respostas | **20** |
+| Total de acertos | **13** |
+| Total de penalizações | **0** |
+| Situação do eixo | **Aprovado no Eixo Prova** (corte de 19/10) |
 
-| Bloco | Desempenho |
-|-------|------------|
-| B1 + B2 (peso maior) | 1 único erro em 12 respondidas (a condicional das 24000 senhas: achou 3000 e subtraiu sem motivo; a correta era 3000) |
-| B3 | 2 acertos de 5 |
-| B4 | não reportado (assumido neutro na estimativa) |
-
-- **~13 acertos confirmados**, trilha alta nas transições B1→B2 e B2→B3 (trilha alta paga mais por questão, itens 5.1.4 do edital).
-- Equivalência ENEM 8.3.1: 10 acertos ≈ 770 (aprovou em 2026) · 13 acertos ≈ 90/100 · 15 ≈ 930.
-- **Nota estimada do eixo: 85–93/100** (cenário central ~88; usado neste painel como **14/20** ≈ 890 ENEM).
-- Detalhe oficial fino (nota exata do eixo) aguardando comunicação definitiva na Adalove/e-mail.
+- **Zero penalizações** = o protocolo do descarte (exatamente 1 X por bloco)
+  foi executado perfeitamente, como nos simulados 6, 7 e 8.
+- Equivalência ENEM 8.3.1 do edital: 10 acertos ≈ 770 (aprovou em 2026) ·
+  13 acertos ≈ **90/100** · 15 ≈ 930 → corte 2026 ≈ 10 acertos: **3 acima do corte**.
+- Único erro nos Blocos 1–2 (peso maior): a condicional das 24000 senhas
+  (achou 3000 e subtraiu sem motivo; correta = 3000). B3: 2 acertos de 5.
+- **Nota estimada do eixo: 85–93/100** (cenário central ~88, usado nas simulações).
+- Folha corrigida oficial arquivada: [`resultados/eixo-prova-folha-corrigida.pdf`](eixo-prova-folha-corrigida.pdf).
 
 ## 2. Eixo Perfil — 19–26/10/2026 (entregue)
 
@@ -31,7 +37,7 @@ Aprovado no corte do Eixo Prova (divulgado 19/10 na Adalove) — Eixo Perfil lib
 | Redação 1 — Armaggedon (599 palavras) | **32/40** (banca cega interna: 39/40, banda 37–39,5) |
 | Redação 2 — TALON (579 palavras) | **34/40** (banca cega interna: 39/40, banda 37–39,5) |
 | Extracurricular (TALON + Delta Bank + OBMEP/OBR/OBI + monitoria) | **16/20** |
-| **Total do eixo** | **82/100** (conservador) |
+| **Total do eixo (simulado)** | **82/100** (conservador) |
 
 As duas redações estão publicadas neste repo:
 [`redacao-1-armaggedon.md`](../redacao-1-armaggedon.md) ·
@@ -46,7 +52,7 @@ Dinâmica de grupo avaliada em Comunicação 30 / Colaboração 40 / Pensamento 
 | Colaboração | 30/40 |
 | Comunicação | 21/30 |
 | Pensamento Computacional/Crítico | 22/30 |
-| **Total do eixo** | **73/100** (autoavaliação conservadora) |
+| **Total do eixo (simulado)** | **73/100** (autoavaliação conservadora) |
 
 Preparação completa na pasta [`eixo-projeto/`](../eixo-projeto/) (14 arquivos:
 card de bolso, 10 simulados de cenário, diário de erros, apresentação de 2 min, rubrica).
@@ -58,24 +64,23 @@ card de bolso, 10 simulados de cenário, diário de erros, apresentação de 2 m
 - Munição usada: arco das 3 bolsas por mérito, TALON + Delta Bank em produção,
   projeto de vida (tech lead, primeiro diploma da casa).
 
-## 5. Nota final simulada e veredito
+## 5. Projeção final (SIMULAÇÃO — não é resultado)
 
 | Eixo | Nota |
 |------|------|
-| Prova | ~88/100 |
-| Perfil | ~82/100 |
-| Projeto | ~73/100 |
-| **Média final (1/3 cada)** | **7,2/10** (faixa 6,8–7,6) |
+| Prova (13/20 oficial ≈ 88) | ~88/100 |
+| Perfil (simulado) | ~82/100 |
+| Projeto (simulado) | ~73/100 |
+| **Média final projetada (1/3 cada)** | **~7,1/10** (faixa 6,8–7,5) |
 
-### Veredito: **APROVADO** ✅
+- Probabilidade de aprovação (simulação): **~88%**
+- Probabilidade de bolsa (simulação): **~82%** (acima do corte histórico)
 
-- Probabilidade de aprovação: **~88%**
-- Probabilidade de bolsa: **~82%** (acima do corte histórico das últimas edições)
-- Marcos oficiais: **03/12** 1ª chamada · 11/12 2ª chamada · 22/12 3ª chamada ·
-  **10/12** resultado da bolsa · matrícula de bolsistas 10–23/12.
+### Resultado final: **aguardando 03/12** (e-mail + Adalove — vigiar spam)
 
 ---
 
 > Notas de Perfil/Projeto/Entrevista são **estimativas simuladas** (rubricas internas,
-> conservadoras); a única nota oficial até aqui é o resultado do Eixo Prova (aprovado).
-> Este arquivo será atualizado quando os resultados oficiais de 03/12 e 10/12 saírem.
+> conservadoras). Oficial até aqui: 13/20 acertos e zero penalizações no Eixo Prova,
+> aprovado no corte do eixo. Este arquivo será atualizado com o resultado final em 03/12
+> e com o da bolsa em 10/12.
