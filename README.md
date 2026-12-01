@@ -82,3 +82,13 @@ em vez de gabarito.
   da preparação). Publicado por decisão do dono do repo; remoção futura
   por conta dele.
 - Material de estudo pessoal; os direitos das questões são da Inteli.
+
+
+## Redações — Eixo Perfil
+
+Redações finais submetidas no processo seletivo (faixa 450–600 palavras):
+
+| Arquivo | Tema | Palavras |
+|---------|------|----------|
+| [`redacao-1-armaggedon.md`](redacao-1-armaggedon.md) | Equipe Armaggedon — campeã de inovação em robótica | 599 |
+| [`redacao-2-talon.md`](redacao-2-talon.md) | TALON — rastreamento animal com ESP32 | 579 |
